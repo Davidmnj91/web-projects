@@ -13,8 +13,7 @@
     "accommodations": "Accommodations",
     "faq": "FAQ",
     "blog": "Blog",
-    "contact": "Contact",
-    "404": "FOUR ZERO FOUR"
+    "contact": "Contact"
   },
   "home-page": {
     "language": "Language.",
@@ -467,6 +466,8 @@
     "visit-chanel": "Visit our channel"
   },
   "not-found-page": {
+    "title": "Oops! This suitcase got lost",
+    "description": "The page you are looking for doesn't exist or has changed destination. Let's get you back on track.",
     "back-to-home": "Back to home"
   },
   "top-destinations": {

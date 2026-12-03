@@ -13,8 +13,7 @@
     "accommodations": "Alojamientos",
     "faq": "FAQ",
     "blog": "Blog",
-    "contact": "Contacto",
-    "404": "CUATRO ZERO CUATRO"
+    "contact": "Contacto"
   },
   "home-page": {
     "language": "Idioma.",
@@ -467,6 +466,8 @@
     "visit-chanel": "Visita nuestro canal"
   },
   "not-found-page": {
+    "title": "¡Vaya! Esta maleta se ha perdido",
+    "description": "La página que buscas no existe o ha cambiado de destino. Te ayudamos a volver al buen camino.",
     "back-to-home": "Vuelta a casa"
   },
   "top-destinations": {
