@@ -1,7 +1,7 @@
 'use client'
 
 import clsx from 'clsx'
-import { motion, useInView } from 'framer-motion'
+import { motion, useInView } from 'motion/react'
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
 import React, { useCallback, useRef, useState } from 'react'
@@ -13,7 +13,7 @@ import main_bg from '../../../public/images/main_bg.webp'
 
 import type { Faqs } from '@/types/faq'
 import type { Subset } from '@/types/types'
-import type { Variants } from 'framer-motion'
+import type { Variants } from 'motion/react'
 
 import { buttonTypes, tagButtonTypes } from '@/components/button/button'
 import { CommitmentsCarousel } from '@/components/commitments-carousel/commitments-carousel'
