@@ -1,55 +1,46 @@
 #!/bin/bash
 
-# VERCEL_GIT_COMMIT_REF is the branch currently being deployed (e.g., "main" or "feat/login")
-CURRENT_BRANCH="$VERCEL_GIT_COMMIT_REF"
-COMMIT_MSG=$(git log -1 --pretty=%B)
+# Vercel "Ignored Build Step" for the apps in this monorepo.
+# Runs from the project Root Directory (e.g. apps/lea4int) before install.
+# Exit 1 -> Vercel builds. Exit 0 -> Vercel cancels the deployment.
 
-echo "🌿 Current branch: $CURRENT_BRANCH"
-echo "🔍 Analyzing commit: $COMMIT_MSG"
+PACKAGE=$(node -p "require('./package.json').name")
 
-# -----------------------------------------------------------------------------
-# CASE 1: Production (Main Branch)
-# -----------------------------------------------------------------------------
-if [[ "$CURRENT_BRANCH" == "main" ]]; then
-  echo "🚀 Production branch detected (main)."
-  echo "⏩ Skipping commit name validation on main (to allow Merge commits)."
+echo "🌿 Branch: $VERCEL_GIT_COMMIT_REF"
+echo "📦 Package: $PACKAGE"
 
-  # On main, we rely purely on Turbo.
-  # If files in this app changed -> Deploy.
-  # If only README or a neighbor app changed -> Cancel.
+# Compare against the last successful deployment of this branch when Vercel provides it.
+# Otherwise (first deployment of a branch) compare the whole branch against main,
+# not just the last commit.
+BASE="$VERCEL_GIT_PREVIOUS_SHA"
 
-  echo "🔍 Running turbo-ignore for production..."
-  npx turbo-ignore
+if [ -n "$BASE" ] && ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+  echo "⚠️  Previous deployment $BASE is not in the clone. Comparing against main instead."
+  BASE=""
+fi
 
-  # Capture turbo-ignore exit code
-  EXIT_CODE=$?
-
-  if [ $EXIT_CODE -eq 1 ]; then
-    echo "✅ Changes detected. Proceeding with Production deployment."
-  else
-    echo "🛑 No relevant changes. Cancelling Production deployment."
+if [ -z "$BASE" ]; then
+  if git fetch --quiet --depth=100 origin main 2>/dev/null; then
+    BASE=$(git merge-base HEAD FETCH_HEAD 2>/dev/null)
   fi
-
-  exit $EXIT_CODE
 fi
 
-# -----------------------------------------------------------------------------
-# CASE 2: Preview (Pull Requests)
-# -----------------------------------------------------------------------------
-echo "🧪 Preview branch detected."
-
-# 1. Strict commit message validation (Only for PRs)
-# This enforces Conventional Commits during development
-if [[ ! "$COMMIT_MSG" =~ ^(fix|feat)(\(.*\))?:.+ ]]; then
-  echo "🛑 PR/Commit title does not start with 'fix' or 'feat'. Cancelling Preview."
-  echo "ℹ️  Note: Use a title like 'feat: new login' to trigger a preview."
-  exit 0 # Exit 0 tells Vercel to CANCEL the build (Ignore)
+if [ -z "$BASE" ]; then
+  echo "⚠️  Could not determine a base commit. Building to be safe."
+  exit 1
 fi
 
-echo "✅ Valid commit format."
+echo "🔍 Checking changes since $BASE..."
 
-# 2. File change validation (Turbo)
-# If turbo-ignore returns 1 (changes found), Vercel proceeds.
-# If turbo-ignore returns 0 (no changes), Vercel cancels.
-echo "🔍 Running turbo-ignore for preview..."
-npx turbo-ignore
+# --exit-code: 1 if the package is affected (build), 0 if not (cancel).
+# Any error also exits non-zero, so Vercel builds rather than silently skipping.
+npx --yes turbo@^2 query affected --packages "$PACKAGE" --base "$BASE" --exit-code > /dev/null
+EXIT_CODE=$?
+
+if [ $EXIT_CODE -eq 0 ]; then
+  echo "🛑 $PACKAGE is not affected. Cancelling deployment."
+else
+  echo "✅ $PACKAGE is affected. Proceeding with deployment."
+fi
+
+exit $EXIT_CODE
