@@ -1,9 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "rangeStrategy": "replace",
-  "schedule": ["* 12 * * 0"],
+  "schedule": ["* * * * 0"],
   "timezone": "Europe/Madrid",
   "minimumReleaseAge": "14 days",
   "prConcurrentLimit": 5,
