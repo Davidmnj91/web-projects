@@ -363,6 +363,38 @@
         "choose": "¿Por que escoger Gante?",
         "reason": "Descubre diversas razones para elegir Gante para una experiencia internacional inmersiva, donde su ambiente multicultural y vibrante comunidad estudiantil internacional se cruzan con el prestigio de albergar una de las mejores universidades de Europa. Gante destaca por su asequibilidad, un transporte público eficiente y un entorno propicio para la bicicleta, creando una ciudad accesible e inclusiva.<br></br>Aprovecha la diversidad lingüística con las tres lenguas oficiales de Bélgica: neerlandés, francés y alemán, ofreciendo una oportunidad única para perfeccionar las habilidades lingüísticas. Situada en el centro de Europa, Gante sirve como puerta de entrada para la exploración, fomentando el intercambio cultural y facilitando los viajes a ciudades vecinas. Su constante alta clasificación en términos de calidad de vida asegura un entorno cómodo y seguro para que los estudiantes prosperen. Reconocida por su infraestructura amigable con las bicicletas, Gante promueve el transporte sostenible, permitiendo a los estudiantes explorar la ciudad de manera conveniente. Como una de las ciudades históricas de Bélgica, Gante cuenta con numerosos hitos culturales, fusionando sin problemas el encanto histórico con la excelencia académica.",
         "know": "Conoce Gante"
+      },
+      "porto": {
+        "title": "Oporto",
+        "country": "Portugal",
+        "destinations": "Destinos",
+        "choose": "¿Por qué elegir Oporto?",
+        "reason": "Oporto es una ciudad encantadora y vibrante que combina un rico patrimonio cultural con un entorno empresarial moderno e innovador. Situada a orillas del río Duero, la ciudad es conocida por su bella arquitectura, su ambiente acogedor, su deliciosa gastronomía y su cercanía al océano Atlántico.<br></br><br></br>Oporto ofrece un entorno excelente para el desarrollo profesional y personal gracias a su dinámico tejido empresarial, su creciente sector tecnológico y sus instituciones educativas internacionales. Es un destino ideal para quienes buscan adquirir una valiosa experiencia laboral, descubrir nuevas prácticas profesionales y desarrollar sus competencias interculturales.<br></br><br></br>Oporto es también un destino excelente para realizar unas prácticas en inglés, lo que te permitirá mejorar tus habilidades de comunicación en inglés en un entorno profesional e internacional. Su sistema de transporte público y su animado ambiente estudiantil hacen de Oporto un destino atractivo para tu experiencia internacional.",
+        "know": "Conoce Oporto"
+      },
+      "valladolid": {
+        "title": "Valladolid",
+        "country": "España",
+        "destinations": "Destinos",
+        "choose": "¿Por qué elegir Valladolid?",
+        "reason": "Valladolid es una ciudad acogedora situada en el corazón de Castilla y León, que ofrece la combinación perfecta de cultura española, historia, educación y desarrollo profesional. Su tamaño cómodo, su agradable ambiente y sus excelentes conexiones ferroviarias con Madrid la convierten en un destino atractivo para una experiencia internacional.<br></br><br></br>La ciudad cuenta con un sólido entorno industrial y empresarial, especialmente en los sectores de la automoción, la ingeniería y la agroalimentación. Su tradición académica y sus instituciones educativas hacen también de Valladolid un destino excelente para estudiantes, docentes y profesionales que buscan ampliar sus conocimientos y competencias.<br></br><br></br>Vivir en Valladolid es una gran oportunidad para sumergirte en la cultura española, mejorar tu nivel de español, descubrir las tradiciones locales y disfrutar de la auténtica gastronomía española mientras creces tanto a nivel profesional como personal.",
+        "know": "Conoce Valladolid"
+      },
+      "salamanca": {
+        "title": "Salamanca",
+        "country": "España",
+        "destinations": "Destinos",
+        "choose": "¿Por qué elegir Salamanca?",
+        "reason": "Salamanca es una de las ciudades universitarias más emblemáticas de España. Conocida por su impresionante patrimonio histórico, su bella arquitectura y su animada comunidad de estudiantes internacionales, Salamanca ofrece un entorno único para el aprendizaje y el desarrollo personal.<br></br><br></br>Sede de una de las universidades más antiguas de Europa, la ciudad tiene una larga tradición educativa, lo que la convierte en un destino excelente para estudiantes, docentes y profesionales de la educación que deseen descubrir nuevas metodologías de aprendizaje, intercambiar buenas prácticas y desarrollar sus competencias profesionales.<br></br><br></br>Su ambiente multicultural, su centro histórico fácil de recorrer a pie y su rica vida cultural hacen de Salamanca un lugar ideal para disfrutar de una experiencia educativa en el extranjero. Es también un destino perfecto para mejorar tu español mientras conoces a personas de todo el mundo y descubres el auténtico estilo de vida español.",
+        "know": "Conoce Salamanca"
+      },
+      "palermo": {
+        "title": "Palermo",
+        "country": "Italia",
+        "destinations": "Destinos",
+        "choose": "¿Por qué elegir Palermo?",
+        "reason": "Palermo, la capital de Sicilia, es una vibrante ciudad mediterránea que combina un rico patrimonio cultural con un ambiente animado y acogedor. Conocida por su arquitectura histórica, sus coloridos mercados, su deliciosa gastronomía y su preciosa costa, Palermo ofrece un escenario único para una experiencia internacional.<br></br><br></br>La ciudad ofrece un entorno inspirador para el desarrollo profesional y personal, especialmente en ámbitos como el turismo, la hostelería, la cultura y la educación. Estudiantes, docentes y profesionales pueden descubrir nuevas formas de trabajar, desarrollar sus competencias profesionales y adquirir una valiosa experiencia intercultural.<br></br><br></br>Vivir en Palermo ofrece la oportunidad de explorar las tradiciones sicilianas, conocer a personas de diferentes orígenes culturales y disfrutar del estilo de vida mediterráneo mientras ganas independencia y creces tanto a nivel profesional como personal.",
+        "know": "Conoce Palermo"
       }
     },
     "services": {
@@ -464,6 +496,22 @@
       "ghent": {
         "title": "Gante",
         "country": "Bélgica"
+      },
+      "porto": {
+        "title": "Oporto",
+        "country": "Portugal"
+      },
+      "valladolid": {
+        "title": "Valladolid",
+        "country": "España"
+      },
+      "salamanca": {
+        "title": "Salamanca",
+        "country": "España"
+      },
+      "palermo": {
+        "title": "Palermo",
+        "country": "Italia"
       }
     }
   },

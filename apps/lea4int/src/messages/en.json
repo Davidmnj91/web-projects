@@ -363,6 +363,38 @@
         "choose": "Why choose Ghent?",
         "reason": "Discover diverse reasons to choose Ghent for an immersive international experience, where its multicultural atmosphere and vibrant international student community intersect with the prestige of hosting one of Europe's top universities. Ghent stands out with affordability, efficient public transport, and a bicycle-friendly environment, creating an accessible and inclusive city. Embrace linguistic diversity with Belgium's three official languages—Dutch, French, and German—offering a unique opportunity to refine language skills. Centrally located in Europe, Ghent serves as a gateway for exploration, fostering cultural exchange and easy travel to neighboring cities.Its consistent high ranking in terms of quality of life ensures a comfortable and secure environment for students to thrive. Recognized for its bike-friendly infrastructure, Ghent promotes sustainable transportation, enabling students to conveniently explore the city. As one of Belgium's historic cities, Ghent boasts numerous cultural landmarks, seamlessly blending historical charm with academic excellence.",
         "know": "Know Ghent"
+      },
+      "porto": {
+        "title": "Porto",
+        "country": "Portugal",
+        "destinations": "Destinations",
+        "choose": "Why choose Porto?",
+        "reason": "Porto is a charming and vibrant city that combines a rich cultural heritage with a modern and innovative business environment. Located along the Douro River, the city is known for its beautiful architecture, welcoming atmosphere, delicious cuisine and proximity to the Atlantic Ocean.<br></br><br></br>Porto offers an excellent environment for professional and personal development thanks to its dynamic business community, growing technology sector and international educational institutions. It is an ideal destination for those looking to gain valuable work experience, discover new professional practices and develop their intercultural skills.<br></br><br></br>Porto is also an excellent destination for completing an internship in English, allowing you to improve your English communication skills in a professional and international environment. Its public transportation system and lively student atmosphere make Porto an attractive destination for your international experience.",
+        "know": "Know Porto"
+      },
+      "valladolid": {
+        "title": "Valladolid",
+        "country": "Spain",
+        "destinations": "Destinations",
+        "choose": "Why choose Valladolid?",
+        "reason": "Valladolid is a welcoming city located in the heart of Castilla y León, offering the perfect combination of Spanish culture, history, education and professional development. Its comfortable size, pleasant atmosphere and excellent railway connections with Madrid make it an attractive destination for an international experience.<br></br><br></br>The city has a strong industrial and business environment, particularly in the automotive, engineering and agri-food sectors. Its academic tradition and educational institutions also make Valladolid an excellent destination for students, teachers and professionals looking to enhance their knowledge and skills.<br></br><br></br>Living in Valladolid provides a great opportunity to immerse yourself in Spanish culture, improve your Spanish language skills, discover local traditions and enjoy authentic Spanish gastronomy while growing both professionally and personally.",
+        "know": "Know Valladolid"
+      },
+      "salamanca": {
+        "title": "Salamanca",
+        "country": "Spain",
+        "destinations": "Destinations",
+        "choose": "Why choose Salamanca?",
+        "reason": "Salamanca is one of the most emblematic university cities in Spain. Known for its impressive historical heritage, beautiful architecture and lively international student community, Salamanca offers a unique environment for learning and personal development.<br></br><br></br>Home to one of the oldest universities in Europe, the city has a long-standing educational tradition, making it an excellent destination for students, teachers and educational professionals who wish to discover new learning methodologies, exchange good practices and develop their professional skills.<br></br><br></br>Its multicultural atmosphere, walkable city centre and rich cultural life make Salamanca an ideal place to enjoy an educational experience abroad. It is also a perfect destination to enhance your Spanish language skills while meeting people from all over the world and discovering the authentic Spanish way of life.",
+        "know": "Know Salamanca"
+      },
+      "palermo": {
+        "title": "Palermo",
+        "country": "Italy",
+        "destinations": "Destinations",
+        "choose": "Why choose Palermo?",
+        "reason": "Palermo, the capital of Sicily, is a vibrant Mediterranean city that combines a rich cultural heritage with a lively and welcoming atmosphere. Known for its historic architecture, colourful markets, delicious cuisine and beautiful coastline, Palermo offers a unique setting for an international experience.<br></br><br></br>The city provides an inspiring environment for professional and personal development, particularly in areas such as tourism, hospitality, culture and education. Students, teachers and professionals can discover new working practices, develop their professional skills and gain valuable intercultural experience.<br></br><br></br>Living in Palermo offers the opportunity to explore Sicilian traditions, meet people from different cultural backgrounds and enjoy the Mediterranean lifestyle while developing independence and growing both professionally and personally.",
+        "know": "Know Palermo"
       }
     },
     "services": {
@@ -464,6 +496,22 @@
       "ghent": {
         "title": "Ghent",
         "country": "Belgium"
+      },
+      "porto": {
+        "title": "Porto",
+        "country": "Portugal"
+      },
+      "valladolid": {
+        "title": "Valladolid",
+        "country": "Spain"
+      },
+      "salamanca": {
+        "title": "Salamanca",
+        "country": "Spain"
+      },
+      "palermo": {
+        "title": "Palermo",
+        "country": "Italy"
       }
     }
   },

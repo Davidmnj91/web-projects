@@ -274,7 +274,7 @@ export default function HomePage() {
           />
         </section>
         <section id='top-destinations'>
-          <TopDestinations destinations={[Destinations.PRAGUE, Destinations.MADRID, Destinations.MALAGA]} />
+          <TopDestinations destinations={[Destinations.PRAGUE, Destinations.PORTO, Destinations.PALERMO]} />
         </section>
         <section id='faq'>
           <div className='desktop:mt-14 flex flex-col items-center justify-center px-2.5 pt-16'>
