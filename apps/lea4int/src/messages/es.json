@@ -16,11 +16,13 @@
     "contact": "Contacto"
   },
   "home-page": {
-    "language": "Idioma.",
-    "education": "Educación.",
-    "travel": "Viajar.",
-    "slogan": "LEA 4 International promueve la Educación Superior en el Extranjero mediante la planificación, implementación y coordinación de una variedad de proyectos educativos. Trabajamos en colaboración con programas de financiamiento como Erasmus+ en diversos países europeos.",
-    "request-more-info": "Infórmate",
+    "hero-title": {
+      "line-1": "Tu",
+      "line-2": "viaje",
+      "line-3": "empieza aquí."
+    },
+    "slogan": "LEA 4 International crea oportunidades de aprendizaje, intercambio cultural y crecimiento personal en el extranjero.<br></br><br></br>A través de proyectos educativos europeos, como Erasmus+, y de colaboraciones internacionales como los programas Au Pair, conectamos a las personas con experiencias enriquecedoras que inspiran el aprendizaje, el descubrimiento y nuevas perspectivas.",
+    "request-more-info": "Solicita más información",
     "who-we-are": {
       "title": "Quiénes somos",
       "description": "LEA 4 International es una empresa de gestión de proyectos y consultoría especializada en la planificación, organización y ejecución de una variedad de proyectos educativos."

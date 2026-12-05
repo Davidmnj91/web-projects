@@ -1,5 +1,6 @@
 'use client'
 
+import { ArrowRightIcon } from '@phosphor-icons/react'
 import clsx from 'clsx'
 import { motion, useInView } from 'motion/react'
 import Link from 'next/link'
@@ -96,17 +97,17 @@ export default function HomePage() {
           }}
         />
         <div className='m-auto mt-[-80px] flex h-screen w-full flex-col items-center justify-center'>
-          <div>
-            <Typography as='h1' size='heading-4xl' color='basics-disabled' className='text-center'>
-              {t('language')}
+          <h1 className='text-center'>
+            <Typography as='span' size='heading-4xl' color='basics-white' className='block'>
+              {t('hero-title.line-1')}
             </Typography>
-            <Typography as='h1' size='heading-4xl' color='basics-disabled' className='text-center'>
-              {t('education')}
+            <Typography as='span' size='heading-4xl' color='basics-white' className='block'>
+              {t('hero-title.line-2')}
             </Typography>
-            <Typography as='h1' size='heading-4xl' color='basics-disabled' className='text-center'>
-              {t('travel')}
+            <Typography as='span' size='heading-4xl' color='star' className='block'>
+              {t('hero-title.line-3')}
             </Typography>
-          </div>
+          </h1>
           <div className='mt-[36px]'>
             <Typography
               as='h2'
@@ -119,6 +120,7 @@ export default function HomePage() {
           </div>
           <Link href={'/contact/individual'} className={clsx('mt-[60px]', buttonTypes({ intent: 'primary' }))}>
             {t('request-more-info')}
+            <ArrowRightIcon size={20} aria-hidden='true' />
           </Link>
         </div>
         <section id='who-we-are'>

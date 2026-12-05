@@ -16,10 +16,12 @@
     "contact": "Contact"
   },
   "home-page": {
-    "language": "Language.",
-    "education": "Education.",
-    "travel": "Travel.",
-    "slogan": "LEA 4 International promotes Leading Education Abroad through the planification, implementation and coordination of a variety of educational projects. We work in collaboration with funding programs such as Erasmus+ in different European countries.",
+    "hero-title": {
+      "line-1": "Your",
+      "line-2": "Journey",
+      "line-3": "Starts Here."
+    },
+    "slogan": "LEA 4 International creates opportunities for learning, cultural exchange and personal growth abroad.<br></br><br></br>Through European educational projects, including Erasmus+, and international collaborations such as Au Pair programs, we connect people with meaningful experiences that inspire learning, discovery and new perspectives.",
     "request-more-info": "Request more information",
     "who-we-are": {
       "title": "Who We Are",
