@@ -71,7 +71,7 @@ export default function HomePage() {
       <motion.header
         variants={headerVariants}
         animate={inView && !menuOpen ? 'transparent' : 'opaque'}
-        className='desktop:p-10 sticky top-0 z-50 flex h-[80px] items-center justify-between px-6 py-2.5'
+        className='desktop:p-10 sticky top-0 z-50 flex h-20 items-center justify-between px-6 py-2.5'
       >
         <FullLogo width={129} height={50} />
         <div className='desktop:hidden'>
@@ -96,7 +96,7 @@ export default function HomePage() {
             backgroundRepeat: 'no-repeat',
           }}
         />
-        <div className='m-auto mt-[-80px] flex min-h-screen w-full flex-col items-center justify-center pt-[140px] pb-12'>
+        <div className='m-auto -mt-20 flex min-h-screen w-full flex-col items-center justify-center pt-20 pb-12'>
           <h1 className='text-center opacity-40'>
             <Typography as='span' size='heading-4xl' color='basics-white' className='block leading-[0.95]'>
               {t('hero-title.line-1')}
