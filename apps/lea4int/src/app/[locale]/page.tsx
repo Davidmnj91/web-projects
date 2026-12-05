@@ -96,15 +96,15 @@ export default function HomePage() {
             backgroundRepeat: 'no-repeat',
           }}
         />
-        <div className='m-auto mt-[-80px] flex h-screen w-full flex-col items-center justify-center'>
-          <h1 className='text-center'>
-            <Typography as='span' size='heading-4xl' color='basics-white' className='block'>
+        <div className='m-auto mt-[-80px] flex min-h-screen w-full flex-col items-center justify-center pt-[140px] pb-12'>
+          <h1 className='text-center opacity-40'>
+            <Typography as='span' size='heading-4xl' color='basics-white' className='block leading-[0.95]'>
               {t('hero-title.line-1')}
             </Typography>
-            <Typography as='span' size='heading-4xl' color='basics-white' className='block'>
+            <Typography as='span' size='heading-4xl' color='basics-white' className='block leading-[0.95]'>
               {t('hero-title.line-2')}
             </Typography>
-            <Typography as='span' size='heading-4xl' color='star' className='block'>
+            <Typography as='span' size='heading-4xl' color='star' className='block leading-[0.95]'>
               {t('hero-title.line-3')}
             </Typography>
           </h1>
