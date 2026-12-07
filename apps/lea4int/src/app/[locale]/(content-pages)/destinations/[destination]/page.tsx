@@ -10,21 +10,27 @@ import React, { use } from 'react'
 import dublin_1_bg from '../../../../../../public/images/destinations/dublin_1_bg.webp'
 import dublin_2_bg from '../../../../../../public/images/destinations/dublin_2_bg.webp'
 import dublin_bg from '../../../../../../public/images/destinations/dublin_bg.webp'
-import ghent_1_bg from '../../../../../../public/images/destinations/ghent_1_bg.webp'
-import ghent_2_bg from '../../../../../../public/images/destinations/ghent_2_bg.webp'
-import ghent_bg from '../../../../../../public/images/destinations/ghent_bg.webp'
 import krakow_1_bg from '../../../../../../public/images/destinations/krakow_1_bg.webp'
 import krakow_2_bg from '../../../../../../public/images/destinations/krakow_2_bg.webp'
 import krakow_bg from '../../../../../../public/images/destinations/krakow_bg.webp'
-import madrid_1_bg from '../../../../../../public/images/destinations/madrid_1_bg.webp'
-import madrid_2_bg from '../../../../../../public/images/destinations/madrid_2_bg.webp'
-import madrid_bg from '../../../../../../public/images/destinations/madrid_bg.webp'
 import malaga_1_bg from '../../../../../../public/images/destinations/malaga_1_bg.webp'
 import malaga_2_bg from '../../../../../../public/images/destinations/malaga_2_bg.webp'
 import malaga_bg from '../../../../../../public/images/destinations/malaga_bg.webp'
+import palermo_1_bg from '../../../../../../public/images/destinations/palermo_1_bg.webp'
+import palermo_2_bg from '../../../../../../public/images/destinations/palermo_2_bg.webp'
+import palermo_bg from '../../../../../../public/images/destinations/palermo_bg.webp'
+import porto_1_bg from '../../../../../../public/images/destinations/porto_1_bg.webp'
+import porto_2_bg from '../../../../../../public/images/destinations/porto_2_bg.webp'
+import porto_bg from '../../../../../../public/images/destinations/porto_bg.webp'
 import prague_1_bg from '../../../../../../public/images/destinations/prague_1_bg.webp'
 import prague_2_bg from '../../../../../../public/images/destinations/prague_2_bg.webp'
 import prague_main_bg from '../../../../../../public/images/destinations/prague_main_bg.webp'
+import salamanca_1_bg from '../../../../../../public/images/destinations/salamanca_1_bg.webp'
+import salamanca_2_bg from '../../../../../../public/images/destinations/salamanca_2_bg.webp'
+import salamanca_bg from '../../../../../../public/images/destinations/salamanca_bg.webp'
+import valladolid_1_bg from '../../../../../../public/images/destinations/valladolid_1_bg.webp'
+import valladolid_2_bg from '../../../../../../public/images/destinations/valladolid_2_bg.webp'
+import valladolid_bg from '../../../../../../public/images/destinations/valladolid_bg.webp'
 
 import type { LanguagePageProps } from '@/i18n/config'
 import type { AvailableServices } from '@/types/destinations'
@@ -33,11 +39,13 @@ import type { JSX } from 'react'
 
 import { buttonTypes } from '@/components/button/button'
 import { EuropeMapDublin } from '@/components/maps/dublin.svg'
-import { EuropeMapGhent } from '@/components/maps/ghent.svg'
 import { EuropeMapKrakow } from '@/components/maps/krakow.svg'
-import { EuropeMapMadrid } from '@/components/maps/madrid.svg'
 import { EuropeMapMalaga } from '@/components/maps/malaga.svg'
+import { EuropeMapPalermo } from '@/components/maps/palermo.svg'
+import { EuropeMapPorto } from '@/components/maps/porto.svg'
 import { EuropeMapPrague } from '@/components/maps/prague.svg'
+import { EuropeMapSalamanca } from '@/components/maps/salamanca.svg'
+import { EuropeMapValladolid } from '@/components/maps/valladolid.svg'
 import { Typography } from '@/components/typography/typography'
 import { defaultTranslationVales } from '@/i18n/translation-values'
 import { Destinations } from '@/types/destinations'
@@ -62,19 +70,6 @@ const destinationsProps: Record<Destinations, DestinationPageDetails> = {
       ['work-experience', '/services/erasmus#work-experience'],
       ['job-shadowing', '/services/erasmus#job-shadowing'],
       ['language-courses', '/services/language-courses'],
-      ['concierge', '/services/concierge'],
-    ],
-  },
-  [Destinations.MADRID]: {
-    name: 'madrid',
-    mainImageSrc: madrid_bg.src,
-    mapComponent: <EuropeMapMadrid className={iconClassNames} />,
-    sampleImages: [madrid_1_bg.src, madrid_2_bg.src],
-    servicesAvailable: [
-      ['work-experience', '/services/erasmus#work-experience'],
-      ['job-shadowing', '/services/erasmus#job-shadowing'],
-      ['language-courses', '/services/language-courses'],
-      ['student-exchange', '/services/student-exchange'],
       ['concierge', '/services/concierge'],
     ],
   },
@@ -112,14 +107,48 @@ const destinationsProps: Record<Destinations, DestinationPageDetails> = {
       ['language-courses', '/services/language-courses'],
     ],
   },
-  [Destinations.GHENT]: {
-    name: 'ghent',
-    mainImageSrc: ghent_bg.src,
-    mapComponent: <EuropeMapGhent className={iconClassNames} />,
-    sampleImages: [ghent_1_bg.src, ghent_2_bg.src],
+  [Destinations.PORTO]: {
+    name: 'porto',
+    mainImageSrc: porto_bg.src,
+    mapComponent: <EuropeMapPorto className={iconClassNames} />,
+    sampleImages: [porto_1_bg.src, porto_2_bg.src],
     servicesAvailable: [
       ['work-experience', '/services/erasmus#work-experience'],
       ['job-shadowing', '/services/erasmus#job-shadowing'],
+      ['language-courses', '/services/language-courses'],
+    ],
+  },
+  [Destinations.VALLADOLID]: {
+    name: 'valladolid',
+    mainImageSrc: valladolid_bg.src,
+    mapComponent: <EuropeMapValladolid className={iconClassNames} />,
+    sampleImages: [valladolid_1_bg.src, valladolid_2_bg.src],
+    servicesAvailable: [
+      ['work-experience', '/services/erasmus#work-experience'],
+      ['job-shadowing', '/services/erasmus#job-shadowing'],
+      ['language-courses', '/services/language-courses'],
+    ],
+  },
+  [Destinations.SALAMANCA]: {
+    name: 'salamanca',
+    mainImageSrc: salamanca_bg.src,
+    mapComponent: <EuropeMapSalamanca className={iconClassNames} />,
+    sampleImages: [salamanca_1_bg.src, salamanca_2_bg.src],
+    servicesAvailable: [
+      ['work-experience', '/services/erasmus#work-experience'],
+      ['job-shadowing', '/services/erasmus#job-shadowing'],
+      ['language-courses', '/services/language-courses'],
+    ],
+  },
+  [Destinations.PALERMO]: {
+    name: 'palermo',
+    mainImageSrc: palermo_bg.src,
+    mapComponent: <EuropeMapPalermo className={iconClassNames} />,
+    sampleImages: [palermo_1_bg.src, palermo_2_bg.src],
+    servicesAvailable: [
+      ['work-experience', '/services/erasmus#work-experience'],
+      ['job-shadowing', '/services/erasmus#job-shadowing'],
+      ['language-courses', '/services/language-courses'],
     ],
   },
 }

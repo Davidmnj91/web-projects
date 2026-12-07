@@ -13,12 +13,14 @@ export const ContactUs = () => {
       {/*Mobile version*/}
       <Link
         href={'/contact/individual'}
+        aria-label={t('text')}
         className={clsx(
           'desktop:hidden fixed right-6 bottom-10 z-20',
           buttonTypes({ intent: 'primary', type: 'icon' }),
         )}
       >
-        <ChatCircleTextIcon size={24} />
+        <ChatCircleTextIcon size={24} aria-hidden='true' />
+        <span className='sr-only'>{t('text')}</span>
       </Link>
       {/*Desktop version*/}
       <Link

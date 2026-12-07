@@ -13,29 +13,30 @@
     "accommodations": "Alojamientos",
     "faq": "FAQ",
     "blog": "Blog",
-    "contact": "Contacto",
-    "404": "CUATRO ZERO CUATRO"
+    "contact": "Contacto"
   },
   "home-page": {
-    "language": "Idioma.",
-    "education": "Educación.",
-    "travel": "Viajar.",
-    "slogan": "LEA 4 International promueve la Educación Superior en el Extranjero mediante la planificación, implementación y coordinación de una variedad de proyectos educativos. Trabajamos en colaboración con programas de financiamiento como Erasmus+ en diversos países europeos.",
-    "request-more-info": "Infórmate",
+    "hero-title": {
+      "line-1": "Tu",
+      "line-2": "viaje",
+      "line-3": "empieza aquí."
+    },
+    "slogan": "LEA 4 International crea oportunidades de aprendizaje, intercambio cultural y crecimiento personal en el extranjero.<br></br><br></br>A través de proyectos educativos europeos, como Erasmus+, y de colaboraciones internacionales como los programas Au Pair, conectamos a las personas con experiencias enriquecedoras que inspiran el aprendizaje, el descubrimiento y nuevas perspectivas.",
+    "request-more-info": "Solicita más información",
     "who-we-are": {
-      "title": "Quienes Somos",
+      "title": "Quiénes somos",
       "description": "LEA 4 International es una empresa de gestión de proyectos y consultoría especializada en la planificación, organización y ejecución de una variedad de proyectos educativos."
     },
     "our-focus": {
-      "title": "Nuestra Misión",
+      "title": "Nuestra misión",
       "description": "Nuestro objetivo principal es ayudar a las personas a obtener experiencias significativas en el extranjero que les ayuden a crecer, tanto profesional como personalmente."
     },
     "our-principles": {
-      "title": "Nuestros Principios",
+      "title": "Nuestros principios",
       "description": "En LEA 4 International creemos que tener una experiencia en el extranjero es una gran oportunidad para abrir la mente, explorar <b>diferentes culturas y hablar otros idiomas.</b> Gracias a la globalización, vivimos en un mundo conectado que ofrece muchas oportunidades para <b>viajar y explorar</b> fuera de nuestro país de origen."
     },
     "coming-challenges": {
-      "title": "Superando Desafíos",
+      "title": "Superando desafíos",
       "description": "Salir de nuestra zona de confort y aventurarse en el extranjero puede ser desafiante. Por eso, en LEA 4 International, nos esforzamos por facilitar tu experiencia en el extranjero al proporcionar un apoyo integral y realizar todos los trámites necesarios para tu proyecto."
     },
     "our-commitment": {
@@ -60,7 +61,7 @@
     "see-more": "Saber más"
   },
   "services-page": {
-    "title": "Nuestros Servicios",
+    "title": "Nuestros servicios",
     "message": "Selecciona y descubre nuestros servicios para conocer <br></br>más sobre ellos.",
     "services": {
       "see-more": "Ver más",
@@ -85,7 +86,7 @@
                 "description": "IT: la tecnología de la información (TI) es el uso de computadoras, almacenamiento, redes y otros dispositivos, infraestructuras y procesos físicos para crear, procesar, almacenar, proteger e intercambiar todas las formas de datos electrónicos.<br></br>Multimedia es un campo en crecimiento que forma parte del sector tecnológico e incluye oportunidades profesionales como diseño gráfico, marketing, desarrollo de productos, diseñador multimedia, etc."
               },
               "business": {
-                "title": "Administración de Empresas",
+                "title": "Administración de empresas",
                 "description": "La administración de empresas es un campo amplio que incluye muchos roles, entornos profesionales y oportunidades de crecimiento diferentes. En términos simples, la administración de empresas es el trabajo de gestionar los recursos, el tiempo y las personas de una organización. Este sector profesional incluye salidas profesionales como trabajar en el departamento comercial, financiero o administrativo."
               },
               "tourism": {
@@ -125,7 +126,7 @@
               "description": "<li>Educación y entrenamiento</li><li>Empleo</li><li>Investigación, Desarrollo Tecnológico e Innovación</li><li>Deportes</li><li>Juventud</li>"
             },
             "eligible": {
-              "title": "Quién es puede aplicar?",
+              "title": "¿Quién puede solicitarlo?",
               "description": "<li>Instituciones educacionales</li><li>Autoridades locales</li><li>Organizaciones sin ánimo de lucro</li><li>Pequeñas y medianas empresas (PYMES)</li><li>Empresas de propiedad estatal</li>"
             }
           }
@@ -222,7 +223,7 @@
             "description": "La minería de datos es el proceso de descubrir patrones, tendencias e información valiosa a partir de grandes conjuntos de datos. Implica analizar e interpretar grandes cantidades de datos para descubrir patrones y relaciones ocultos que pueden ser útiles para tomar decisiones comerciales informadas, predicciones y otras aplicaciones.<br></br><br></br>La minería de datos se aplica en diversas industrias, como finanzas, atención médica, marketing y comercio minorista, para extraer información significativa de vastos conjuntos de datos. Desempeña un papel crucial en los procesos de toma de decisiones y el desarrollo de estrategias comerciales. Las técnicas dentro de la minería de datos incluyen clasificación, agrupación, análisis de regresión, minería de reglas de asociación y más."
           },
           "business-ia": {
-            "title": "IA para Empresas",
+            "title": "IA para empresas",
             "description": "La Inteligencia Artificial (IA) se ha convertido en una fuerza transformadora en el panorama empresarial, ofreciendo soluciones innovadoras y oportunidades para la eficiencia, la automatización y la toma de decisiones.<br></br>A continuación se detallan aspectos clave de cómo se utiliza la IA en los negocios:",
             "sub-description": "Las empresas adoptan la IA para la eficiencia, la innovación y para mantenerse competitivas en la era digital. La exitosa integración de la IA en los negocios requiere una planificación cuidadosa, consideraciones éticas y monitoreo continuo. A medida que avanza la tecnología, las empresas aprovechan cada vez más la IA para obtener una ventaja competitiva y adaptarse al cambiante panorama digital.<br></br>Para más información <contact>contáctanos</contact>",
             "we-offer": {
@@ -239,7 +240,7 @@
             }
           },
           "business-development": {
-            "title": "Desarollo Empresarial",
+            "title": "Desarrollo empresarial",
             "description": "El enfoque principal de nuestra formación en desarrollo empresarial es ayudar a las empresas a alcanzar un mayor éxito comercial mediante sesiones de formación en desarrollo empresarial. El modelo típico para esta asistencia es una sesión mensual o trimestral que se centra en un área específica de la formación en desarrollo empresarial. Una sesión estándar tiene una duración de tres horas, y el tamaño del grupo de asistentes suele ser de 10 a 20 personas (también es posible trabajar con grupos más grandes o más pequeños).<br></br>Para más información <contact>contáctanos</contact>"
           }
         }
@@ -263,7 +264,7 @@
           "round-trip": "Encuentro y bienvenida a la llegada",
           "airport": "Traslado al aeropuerto de ida y vuelta",
           "local-transport": "Transporte local",
-          "accommodation": "Alojamiento y Pensión Completa",
+          "accommodation": "Alojamiento y pensión completa",
           "cultural": "Apoyo lingüístico."
         }
       },
@@ -328,7 +329,7 @@
         "title": "Madrid",
         "country": "España",
         "destinations": "Destinos",
-        "choose": "Por que escoger Madrid?",
+        "choose": "¿Por qué elegir Madrid?",
         "reason": "Hay numerosas razones para elegir la capital de España para tu experiencia internacional. Algunos de estos factores incluyen opciones de vivienda asequibles, un extenso y confiable sistema de transporte público, la oportunidad de vivir en una ciudad multicultural y vibrante con muchas actividades, una animada vida nocturna que ofrece diversas opciones, un clima agradable y una deliciosa gastronomía. La ubicación céntrica de Madrid en España brinda la oportunidad de viajar fácilmente por el país. La ciudad también alberga algunas de las mejores universidades de España, mejorando aún más la experiencia en general. Es la ciudad perfecta para mejorar tus habilidades en español, y el significativo número de expatriados que viven aquí ofrece una excelente oportunidad para hablar otros idiomas europeos también.",
         "know": "Conoce Madrid"
       },
@@ -336,7 +337,7 @@
         "title": "Málaga",
         "country": "España",
         "destinations": "Destinos",
-        "choose": "¿Por que escoger Málaga?",
+        "choose": "¿Por qué elegir Málaga?",
         "reason": "Hay diversas razones para elegir Málaga para tu experiencia internacional. Algunas de ellas incluyen viviendas asequibles, transporte público económico, exquisita gastronomía y un clima agradable durante la mayor parte del año. Junto con el carácter abierto y alegre de los lugareños, esto crea una ciudad con una atmósfera vibrante. Málaga es reconocida por la cálida hospitalidad de su gente, lo que hace que los estudiantes se sientan bienvenidos y como en casa. Es un destino ideal para mejorar tus habilidades en español y practicar otros idiomas europeos. Las calles siempre están llenas de gente, contribuyendo al ambiente animado. Málaga cuenta con una vida nocturna vibrante y un rico trasfondo histórico.",
         "know": "Conoce Málaga"
       },
@@ -344,25 +345,57 @@
         "title": "Cracovia",
         "country": "Polonia",
         "destinations": "Destinos",
-        "choose": "¿Por que escoger Cracovia?",
+        "choose": "¿Por qué elegir Cracovia?",
         "reason": "Existen varias razones para elegir Cracovia como tu experiencia internacional. Conocida por su asequibilidad y seguridad, la ciudad presume de una rica historia destacada por su prestigiosa universidad y arquitectura cautivadora. En reconocimiento de su importancia histórica, la UNESCO designó el casco antiguo de Cracovia como Patrimonio de la Humanidad en 1978. Situada en Europa Central, Cracovia sirve como una ubicación estratégica para explorar países y ciudades cercanas, facilitando los viajes y la exploración. El compromiso de la ciudad con la seguridad proporciona un entorno seguro, permitiendo a los estudiantes centrarse en sus estudios y disfrutar plenamente de su tiempo en el extranjero. Además, Cracovia es un centro para estudiantes internacionales, ofreciendo una experiencia multicultural. La presencia de estudiantes de diversos orígenes enriquece el paisaje cultural de la ciudad, brindándote amplias oportunidades para interacciones y experiencias diversas.",
         "know": "Conoce Cracovia"
       },
       "dublin": {
-        "title": "Dublin",
+        "title": "Dublín",
         "country": "Irlanda",
         "destinations": "Destinos",
-        "choose": "¿Por que escoger Dublin?",
+        "choose": "¿Por qué elegir Dublín?",
         "reason": "Descubre diversas razones para elegir la capital de Irlanda para tu experiencia internacional. Dublín, una ciudad acogedora y vibrante, repleta de museos, galerías, bares y restaurantes. Renombrada por su ambiente amigable, Dublín garantiza que los estudiantes internacionales se sientan como en casa desde el momento en que llegan.<br></br>La ciudad alberga universidades de prestigio e instituciones educativas que ofrecen programas académicos de alta calidad en un entorno propicio para el aprendizaje. Dublín proporciona un entorno ideal para mejorar tus habilidades inglés, aprovechando su entorno de habla inglesa nativa y diversos acentos.<br></br>A pesar de su bullicioso carácter, Dublín está cerca de paisajes naturales, incluyendo zonas costeras y pintorescos campos, ofreciendo una armoniosa mezcla de experiencias urbanas y naturales. Notablemente, Dublín ostenta el distinguido título de ser una de las seis Ciudades de la Literatura de la UNESCO.",
-        "know": "Conoce Dublin"
+        "know": "Conoce Dublín"
       },
       "ghent": {
         "title": "Gante",
         "country": "Bélgica",
         "destinations": "Destinos",
-        "choose": "¿Por que escoger Gante?",
+        "choose": "¿Por qué elegir Gante?",
         "reason": "Descubre diversas razones para elegir Gante para una experiencia internacional inmersiva, donde su ambiente multicultural y vibrante comunidad estudiantil internacional se cruzan con el prestigio de albergar una de las mejores universidades de Europa. Gante destaca por su asequibilidad, un transporte público eficiente y un entorno propicio para la bicicleta, creando una ciudad accesible e inclusiva.<br></br>Aprovecha la diversidad lingüística con las tres lenguas oficiales de Bélgica: neerlandés, francés y alemán, ofreciendo una oportunidad única para perfeccionar las habilidades lingüísticas. Situada en el centro de Europa, Gante sirve como puerta de entrada para la exploración, fomentando el intercambio cultural y facilitando los viajes a ciudades vecinas. Su constante alta clasificación en términos de calidad de vida asegura un entorno cómodo y seguro para que los estudiantes prosperen. Reconocida por su infraestructura amigable con las bicicletas, Gante promueve el transporte sostenible, permitiendo a los estudiantes explorar la ciudad de manera conveniente. Como una de las ciudades históricas de Bélgica, Gante cuenta con numerosos hitos culturales, fusionando sin problemas el encanto histórico con la excelencia académica.",
         "know": "Conoce Gante"
+      },
+      "porto": {
+        "title": "Oporto",
+        "country": "Portugal",
+        "destinations": "Destinos",
+        "choose": "¿Por qué elegir Oporto?",
+        "reason": "Oporto es una ciudad encantadora y dinámica que combina un rico patrimonio cultural con un entorno empresarial moderno e innovador. Situada a orillas del río Duero, la ciudad es conocida por su hermosa arquitectura, su ambiente acogedor, su deliciosa gastronomía y su proximidad al océano Atlántico.<br></br><br></br>Oporto ofrece un entorno excelente para el desarrollo profesional y personal gracias a su dinámica comunidad empresarial, su creciente sector tecnológico y sus instituciones educativas internacionales. Es un destino ideal para quienes desean adquirir experiencia laboral, descubrir nuevas prácticas profesionales y desarrollar sus competencias interculturales.<br></br><br></br>Oporto también es un destino excelente para realizar prácticas profesionales en inglés, lo que te permitirá mejorar tus habilidades comunicativas en este idioma dentro de un entorno profesional e internacional. Su red de transporte público y su animado ambiente estudiantil hacen de Oporto un destino muy atractivo para disfrutar de tu experiencia internacional.",
+        "know": "Conoce Oporto"
+      },
+      "valladolid": {
+        "title": "Valladolid",
+        "country": "España",
+        "destinations": "Destinos",
+        "choose": "¿Por qué elegir Valladolid?",
+        "reason": "Valladolid es una ciudad acogedora situada en el corazón de Castilla y León, que ofrece la combinación perfecta de cultura española, historia, educación y desarrollo profesional. Su tamaño manejable, su agradable ambiente y sus excelentes conexiones ferroviarias con Madrid la convierten en un destino atractivo para vivir una experiencia internacional.<br></br><br></br>La ciudad cuenta con un sólido tejido industrial y empresarial, especialmente en los sectores de la automoción, la ingeniería y la industria agroalimentaria. Su tradición académica y sus instituciones educativas hacen también de Valladolid un destino excelente para estudiantes, docentes y profesionales que desean ampliar sus conocimientos y competencias.<br></br><br></br>Vivir en Valladolid te ofrece una gran oportunidad para sumergirte en la cultura española, mejorar tu nivel de español, descubrir las tradiciones locales y disfrutar de la auténtica gastronomía española mientras creces tanto profesional como personalmente.",
+        "know": "Conoce Valladolid"
+      },
+      "salamanca": {
+        "title": "Salamanca",
+        "country": "España",
+        "destinations": "Destinos",
+        "choose": "¿Por qué elegir Salamanca?",
+        "reason": "Salamanca es una de las ciudades universitarias más emblemáticas de España. Conocida por su impresionante patrimonio histórico, su hermosa arquitectura y su animada comunidad estudiantil internacional, Salamanca ofrece un entorno único para el aprendizaje y el desarrollo personal.<br></br><br></br>Sede de una de las universidades más antiguas de Europa, la ciudad cuenta con una larga tradición educativa, lo que la convierte en un destino excelente para estudiantes, docentes y profesionales de la educación que desean descubrir nuevas metodologías de aprendizaje, intercambiar buenas prácticas y desarrollar sus competencias profesionales.<br></br><br></br>Su ambiente multicultural, su centro urbano ideal para recorrer a pie y su riqueza cultural hacen de Salamanca un lugar perfecto para disfrutar de una experiencia educativa en el extranjero. También es un destino ideal para mejorar tu nivel de español mientras conoces a personas de todo el mundo y descubres el auténtico estilo de vida español.",
+        "know": "Conoce Salamanca"
+      },
+      "palermo": {
+        "title": "Palermo",
+        "country": "Italia",
+        "destinations": "Destinos",
+        "choose": "¿Por qué elegir Palermo?",
+        "reason": "Palermo, la capital de Sicilia, es una dinámica ciudad mediterránea que combina un rico patrimonio cultural con un ambiente animado y acogedor. Conocida por su arquitectura histórica, sus coloridos mercados, su deliciosa gastronomía y su hermosa costa, Palermo ofrece un entorno único para vivir una experiencia internacional.<br></br><br></br>La ciudad proporciona un entorno inspirador para el desarrollo profesional y personal, especialmente en ámbitos como el turismo, la hostelería, la cultura y la educación. Estudiantes, docentes y profesionales pueden descubrir nuevas formas de trabajo, desarrollar sus competencias profesionales y adquirir una valiosa experiencia intercultural.<br></br><br></br>Vivir en Palermo te ofrece la oportunidad de descubrir las tradiciones sicilianas, conocer a personas de diferentes culturas y disfrutar del estilo de vida mediterráneo mientras desarrollas tu autonomía y creces tanto profesional como personalmente.",
+        "know": "Conoce Palermo"
       }
     },
     "services": {
@@ -370,7 +403,7 @@
       "see-more": "Saber más sobre este servicio",
       "work-experience": "Prácticas profesionales",
       "job-shadowing": "Observación de profesionales",
-      "language-courses": "Cursos de Idiomas y formaciones",
+      "language-courses": "Cursos de idiomas y formaciones",
       "student-exchange": "Programas de inmersión lingüística",
       "concierge": "Servicios de apoyo a estudiantes"
     }
@@ -385,7 +418,7 @@
         "description": "Elegir un apartamento suele ser una de las mejores opciones para una experiencia a largo plazo en el extranjero. Tendrás un lugar al que llamar hogar en un apartamento totalmente equipado, al mismo tiempo que tendrás la oportunidad de convivir con estudiantes de otras nacionalidades y aprender sobre sus culturas. Optar por tener tu propio espacio y, al mismo tiempo, compartir tiempo y espacio con tus compañeros de piso en las áreas comunes es una gran elección."
       },
       "student-residence": {
-        "title": "Residencia de Estudiantes",
+        "title": "Residencia de estudiantes",
         "description": "Elegir una residencia de estudiantes es adecuado tanto para experiencias cortas como largas en el extranjero. Algunos estudiantes prefieren esta opción solo para estancias cortas, ya que después de un tiempo pueden sentir que pierden la libertad de vivir en un apartamento. Uno de los beneficios de residir en una es que podrás conocer a estudiantes de diferentes países, disfrutarás de una recepción abierta las 24 horas y de comodidades comunes que te brindarán un sentido de comunidad. Algunos campus incluso cuentan con instalaciones deportivas convenientes para algunos estudiantes."
       },
       "host-family": {
@@ -422,12 +455,12 @@
     "roles": {
       "individual": "Individual",
       "host-family": "Familia anfitriona",
-      "institutions": "Escuela o Institución",
+      "institutions": "Escuela o institución",
       "partner": "Conviértete en socio colaborador"
     }
   },
   "privacy-policy-page": {
-    "title": "Politica de privacidad Y Protección de datos",
+    "title": "Política de privacidad y protección de datos",
     "content": "<b>AVISO LEGAL & POLÍTICA DE PRIVACIDAD Y PROTECCIÓN DE DATOS</b> <br></br><br></br>En cumplimiento del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos, y de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, los usuarios expresan su consentimiento para que LEA 4 International utilice sus datos personales con fines informativos relacionados con su blog personal. Los usuarios interesados pueden ejercer libremente sus derechos de acceso, rectificación, supresión, limitación del tratamiento, portabilidad de datos, oposición y el derecho a no ser objeto de decisiones automatizadas con respecto a datos personales, incluida la creación de perfiles, cuando corresponda, escribiendo al responsable y/o a LEA 4 International a <email>info@lea4int.com</email>.<br></br><br></br><b>1. Deber de Información</b><br></br>En cumplimiento del deber de información establecido en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos y garantía de los derechos digitales, se proporciona la siguiente información: LEA 4 International (en adelante, \"el Propietario\") es el titular del sitio web <link>www.lea4int.com</link>.<br></br><br></br><b>2. Derechos de Autor</b><br></br>El usuario del sitio web reconoce y acepta que todo el contenido integrado en él está protegido por derechos de autor, propiedad intelectual y leyes industriales. La propiedad de estos contenidos corresponde exclusivamente al Propietario. El usuario declara y garantiza que sabe que no está autorizado para reproducir, comunicar, distribuir o transformar el contenido incluido en el sitio web sin el consentimiento previo del Propietario. En caso de incumplimiento de esta obligación, las consecuencias recaerán únicamente sobre el usuario infractor.<br></br><br></br><b>3. Restricciones de Uso</b><br></br>No se permite al usuario utilizar los servicios ofrecidos por el Propietario para actividades contrarias a la ley, la moral, el orden público y, en general, debe utilizarlos de acuerdo con las condiciones presentes. El usuario también tiene la obligación de abstenerse de realizar actividades publicitarias o de explotación comercial, enviar cualquier tipo de mensaje utilizando una identidad falsa, así como ocultar de cualquier manera el origen del mensaje o enviar publicidad no solicitada.<br></br><br></br><b>4. Privacidad y Protección de Datos Personales</b><br></br>De acuerdo con la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, se informa a los usuarios del sitio web que los datos personales recopilados a través de formularios se incluirán en un archivo de datos personales propiedad de LEA 4 International. El propósito de este archivo es llevar a cabo acciones informativas en nombre del sitio web <link>www.lea4int.com</link>. El Propietario garantiza los derechos de acceso, rectificación, cancelación y oposición de los datos proporcionados y, en cuanto al uso de los datos incluidos en ellos, se compromete a respetar su confidencialidad y utilizarlos de acuerdo con su propósito, como se indica en la sección anterior. Para ejercer estos derechos, el interesado debe ponerse en contacto indicando 'Sección de Usuarios', ya sea a través de la página de registro o por correo electrónico a <email>info@lea4int.com</email>. El almacenamiento de los datos proporcionados por los usuarios se realiza de acuerdo con todas las garantías de seguridad requeridas por la legislación vigente.<br></br><br></br><b>5. Uso de Cookies en este Sitio Web</b><br></br>Las cookies son pequeños archivos de texto que se almacenan en los dispositivos de los usuarios y ayudan a rastrear y analizar el comportamiento del usuario. Permiten que un sitio web almacene y recupere información sobre los hábitos de navegación de un usuario o una computadora y, según la información que contienen y cómo es utilizada por el equipo, se pueden utilizar para reconocer al usuario. Las cookies no contienen información personal específica y la mayoría de ellas se borran del disco duro al cerrar el navegador (cookies de sesión). La mayoría de los navegadores aceptan cookies como estándar y, independientemente de ellas, los ajustes de seguridad permiten o bloquean cookies temporales o guardadas. Estas cookies se utilizan para recopilar datos para analizar el tráfico y el comportamiento del usuario en el sitio web con el fin de mejorar el sitio web y la experiencia del usuario. Sin su consentimiento expreso, mediante la activación de las cookies en su navegador, LEA 4 International no vinculará sus datos personales proporcionados en el momento del registro o la compra con las cookies. Los usuarios tienen la opción de optar por no participar en el seguimiento de Google Analytics. Aquí están los pasos generales para optar por no participar en el seguimiento de Google Analytics mediante el complemento del navegador:<br></br><br></br><li>Visite la página del Complemento del Navegador para Optar por no Participar en Google Analytics proporcionada por Google.</li><li>Siga las instrucciones en la página para instalar el complemento del navegador para su navegador específico. Una vez instalado, el complemento evitará que el JavaScript de Google Analytics recopile datos sobre las visitas al sitio web del usuario. Es importante tener en cuenta que optar por no participar mediante este método es específico del navegador y del dispositivo donde se instala el complemento. Si los usuarios acceden al sitio web desde un navegador o dispositivo diferente, deberán instalar el complemento en cada uno para garantizar la continuación de la exclusión. Nuestra política de cookies cumple con la normativa de la LSSI-CE (Ley de Servicios de la Sociedad de la Información y el Comercio Electrónico) así como con las normativas de protección de datos, es decir, el RGPD y la LOPDGDD.</li><br></br><b>6. Modificaciones a las Condiciones Generales de Uso</b><br></br>El Propietario se reserva el derecho de modificar o cancelar estas Condiciones Generales en cualquier momento, comprometiéndose a comunicar las nuevas condiciones o la cancelación definitiva.<br></br><br></br><b>7. Responsabilidad del Usuario</b><br></br>El usuario es responsable de cualquier posible reclamación debida al incumplimiento de cualquiera de las manifestaciones de este documento y se compromete a indemnizar al Propietario por cualquier incumplimiento.<br></br><br></br><b>8. Jurisdicción</b><br></br>En caso de discrepancias entre ambas partes con respecto a la interpretación, el cumplimiento y los efectos de estas Condiciones Generales, y en caso de no llegar a un acuerdo para resolverlas, las partes se someten a la jurisdicción de los tribunales de Valladolid (España), renunciando a cualquier otra jurisdicción que les pueda corresponder.<br></br>El Usuario acepta que acceder o utilizar el sitio web implica su adhesión a las condiciones generales que están presentes cada vez que accede al sitio web y que están disponibles para otros usuarios. En consecuencia, el Usuario debe leer cuidadosamente estas condiciones generales. En este sentido, el Usuario se considera una persona que accede, navega o utiliza los servicios de este sitio web.<br></br><br></br><b>9. Preguntas</b><br></br> Si tienes alguna duda o pregunta sobre el tratamiento de tus datos personales, no dudes en escribirnos a la dirección de correo electrónico <email>info@lea4int.com</email>."
   },
   "blog-page": {
@@ -435,6 +468,8 @@
     "visit-chanel": "Visita nuestro canal"
   },
   "not-found-page": {
+    "title": "¡Vaya! Esta maleta se ha perdido",
+    "description": "La página que buscas no existe o ha cambiado de destino. Te ayudamos a volver al buen camino.",
     "back-to-home": "Vuelta a casa"
   },
   "top-destinations": {
@@ -458,12 +493,28 @@
         "country": "Polonia"
       },
       "dublin": {
-        "title": "Dublin",
+        "title": "Dublín",
         "country": "Irlanda"
       },
       "ghent": {
         "title": "Gante",
         "country": "Bélgica"
+      },
+      "porto": {
+        "title": "Oporto",
+        "country": "Portugal"
+      },
+      "valladolid": {
+        "title": "Valladolid",
+        "country": "España"
+      },
+      "salamanca": {
+        "title": "Salamanca",
+        "country": "España"
+      },
+      "palermo": {
+        "title": "Palermo",
+        "country": "Italia"
       }
     }
   },
@@ -478,10 +529,10 @@
         "options": {
           "erasmus": "Proyectos Erasmus+",
           "language-courses": "Cursos de idiomas",
-          "conversational-english-course": "Curso Inglés conversacional",
-          "business-english-course": "Curso Inglés empresarial",
-          "conversational-spanish-course": "Curso Español conversacional",
-          "business-spanish-course": "Curso Español empresarial",
+          "conversational-english-course": "Curso de inglés conversacional",
+          "business-english-course": "Curso de inglés empresarial",
+          "conversational-spanish-course": "Curso de español conversacional",
+          "business-spanish-course": "Curso de español empresarial",
           "machine-learning": "Machine learning",
           "data-mining": "Data mining",
           "business-ai": "IA para empresas",
@@ -491,7 +542,7 @@
       },
       "name": {
         "label": "Nombre",
-        "placeholder": "Introduzca su Nombre",
+        "placeholder": "Introduzca su nombre",
         "error": "Por favor proporcione un nombre"
       },
       "lastname": {
@@ -521,7 +572,7 @@
       },
       "terms": {
         "label": "Acepto reconocer que he leído y acepto las <policy>políticas de privacidad</policy> antes de enviar el formulario",
-        "error": "Debe aceptar los <policy>Términos y Condiciones</policy>"
+        "error": "Debe aceptar los <policy>términos y condiciones</policy>"
       },
       "city": {
         "label": "Ciudad donde vives",
@@ -664,7 +715,7 @@
   "more-info": {
     "title": "¿Buscas más información?",
     "questions": "Estamos aquí para responder a todas tus preguntas. </br></br> ¡Contáctanos hoy!",
-    "more-info": "Más Información",
+    "more-info": "Más información",
     "request-quote": "Solicitar una cotización",
     "host-family": "Conviértete en una familia anfitriona",
     "contact-us": "Contáctanos"
@@ -686,7 +737,7 @@
   "faqs": {
     "erasmus": {
       "what-is-erasmus-plus": {
-        "title": "Que es Erasmus+?",
+        "title": "¿Qué es Erasmus+?",
         "description": "Erasmus+ es el programa de la UE para apoyar la educación, la formación, la juventud y el deporte en Europa. Este programa ofrece oportunidades de movilidad en países de la Unión Europea y países socios, permitiéndote tener una experiencia única en el extranjero."
       },
       "how-to-erasmus-plus": {
@@ -732,6 +783,7 @@
   "footer": {
     "follow-us": "Síguenos en",
     "copyright": "Copyright © 2024. LEA 4 International. Todos los derechos reservados.",
-    "privacy-policy": "Aviso legal y Política de privacidad"
+    "privacy-policy": "Aviso legal y política de privacidad",
+    "erasmus-seal-alt": "Sello de calidad Erasmus+ European Quality Standards"
   }
 }

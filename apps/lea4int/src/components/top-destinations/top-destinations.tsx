@@ -4,11 +4,13 @@ import { useTranslations } from 'next-intl'
 import React from 'react'
 
 import dublin_bg from '../../../public/images/destinations/dublin_bg.webp'
-import ghent_bg from '../../../public/images/destinations/ghent_bg.webp'
 import krakow_bg from '../../../public/images/destinations/krakow_bg.webp'
-import madrid_bg from '../../../public/images/destinations/madrid_bg.webp'
 import malaga_bg from '../../../public/images/destinations/malaga_bg.webp'
+import palermo_bg from '../../../public/images/destinations/palermo_bg.webp'
+import porto_bg from '../../../public/images/destinations/porto_bg.webp'
 import prague_bg from '../../../public/images/destinations/prague_bg.webp'
+import salamanca_bg from '../../../public/images/destinations/salamanca_bg.webp'
+import valladolid_bg from '../../../public/images/destinations/valladolid_bg.webp'
 
 import type { Route } from 'next'
 
@@ -22,11 +24,13 @@ export const TopDestinations = ({ destinations }: { destinations: Destinations[]
 
   const destinationsImages: Record<Destinations, string> = {
     [Destinations.PRAGUE]: prague_bg.src,
-    [Destinations.MADRID]: madrid_bg.src,
     [Destinations.MALAGA]: malaga_bg.src,
     [Destinations.KRAKOW]: krakow_bg.src,
     [Destinations.DUBLIN]: dublin_bg.src,
-    [Destinations.GHENT]: ghent_bg.src,
+    [Destinations.PORTO]: porto_bg.src,
+    [Destinations.VALLADOLID]: valladolid_bg.src,
+    [Destinations.SALAMANCA]: salamanca_bg.src,
+    [Destinations.PALERMO]: palermo_bg.src,
   }
 
   return (

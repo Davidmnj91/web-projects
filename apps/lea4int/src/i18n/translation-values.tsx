@@ -25,17 +25,17 @@ export const defaultTranslationVales: RichTranslationValues = {
     </a>
   ),
   email: (chunks: ReactNode) => (
-    <a aria-label='mail' className='underline' href={`mailto:${chunks}`}>
+    <a className='underline' href={`mailto:${chunks}`}>
       {chunks}
     </a>
   ),
   policy: (chunks: ReactNode) => (
-    <Link aria-label='privacy policy' className='font-bold underline' href={'/privacy-policy'} target={'_blank'}>
+    <Link className='font-bold underline' href={'/privacy-policy'} target={'_blank'}>
       {chunks}
     </Link>
   ),
   contact: (chunks: ReactNode) => (
-    <Link aria-label='contact' className='font-bold underline' href={'/contact/individual'} target={'_blank'}>
+    <Link className='font-bold underline' href={'/contact/individual'} target={'_blank'}>
       {chunks}
     </Link>
   ),
