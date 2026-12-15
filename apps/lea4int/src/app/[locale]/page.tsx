@@ -1,7 +1,8 @@
 'use client'
 
+import { ArrowRightIcon } from '@phosphor-icons/react'
 import clsx from 'clsx'
-import { motion, useInView } from 'framer-motion'
+import { motion, useInView } from 'motion/react'
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
 import React, { useCallback, useRef, useState } from 'react'
@@ -13,7 +14,7 @@ import main_bg from '../../../public/images/main_bg.webp'
 
 import type { Faqs } from '@/types/faq'
 import type { Subset } from '@/types/types'
-import type { Variants } from 'framer-motion'
+import type { Variants } from 'motion/react'
 
 import { buttonTypes, tagButtonTypes } from '@/components/button/button'
 import { CommitmentsCarousel } from '@/components/commitments-carousel/commitments-carousel'
@@ -70,7 +71,7 @@ export default function HomePage() {
       <motion.header
         variants={headerVariants}
         animate={inView && !menuOpen ? 'transparent' : 'opaque'}
-        className='desktop:p-10 sticky top-0 z-50 flex h-[80px] items-center justify-between px-6 py-2.5'
+        className='desktop:p-10 sticky top-0 z-50 flex h-20 items-center justify-between px-6 py-2.5'
       >
         <FullLogo width={129} height={50} />
         <div className='desktop:hidden'>
@@ -95,18 +96,18 @@ export default function HomePage() {
             backgroundRepeat: 'no-repeat',
           }}
         />
-        <div className='m-auto mt-[-80px] flex h-screen w-full flex-col items-center justify-center'>
-          <div>
-            <Typography as='h1' size='heading-4xl' color='basics-disabled' className='text-center'>
-              {t('language')}
+        <div className='m-auto -mt-20 flex min-h-screen w-full flex-col items-center justify-center pt-20 pb-12'>
+          <h1 className='text-center opacity-40'>
+            <Typography as='span' size='heading-4xl' color='basics-white' className='block leading-[0.95]'>
+              {t('hero-title.line-1')}
             </Typography>
-            <Typography as='h1' size='heading-4xl' color='basics-disabled' className='text-center'>
-              {t('education')}
+            <Typography as='span' size='heading-4xl' color='basics-white' className='block leading-[0.95]'>
+              {t('hero-title.line-2')}
             </Typography>
-            <Typography as='h1' size='heading-4xl' color='basics-disabled' className='text-center'>
-              {t('travel')}
+            <Typography as='span' size='heading-4xl' color='star' className='block leading-[0.95]'>
+              {t('hero-title.line-3')}
             </Typography>
-          </div>
+          </h1>
           <div className='mt-[36px]'>
             <Typography
               as='h2'
@@ -119,6 +120,7 @@ export default function HomePage() {
           </div>
           <Link href={'/contact/individual'} className={clsx('mt-[60px]', buttonTypes({ intent: 'primary' }))}>
             {t('request-more-info')}
+            <ArrowRightIcon size={20} aria-hidden='true' />
           </Link>
         </div>
         <section id='who-we-are'>
@@ -274,7 +276,7 @@ export default function HomePage() {
           />
         </section>
         <section id='top-destinations'>
-          <TopDestinations destinations={[Destinations.PRAGUE, Destinations.MADRID, Destinations.MALAGA]} />
+          <TopDestinations destinations={[Destinations.PRAGUE, Destinations.PORTO, Destinations.PALERMO]} />
         </section>
         <section id='faq'>
           <div className='desktop:mt-14 flex flex-col items-center justify-center px-2.5 pt-16'>

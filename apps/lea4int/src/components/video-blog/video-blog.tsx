@@ -33,7 +33,7 @@ export const VideoBlog = ({ videos }: VideoBlogProps) => {
   return (
     <div className='desktop:gap-9 desktop:px-12 flex flex-col gap-6 px-6'>
       <Transition appear show={isOpen} as={Fragment}>
-        <Dialog aria-label='vieo player' as='div' className='relative z-10' onClose={() => setIsOpen(false)}>
+        <Dialog aria-label='video player' as='div' className='relative z-10' onClose={() => setIsOpen(false)}>
           <TransitionChild
             as={Fragment}
             enter='ease-out duration-300'
@@ -137,13 +137,7 @@ export const VideoBlog = ({ videos }: VideoBlogProps) => {
             </button>
           </nav>
         )}
-        <a
-          aria-label='lea4int youtube'
-          href={Contact.youtube}
-          target={'_blank'}
-          className={buttonTypes({ intent: 'primary' })}
-          rel='noreferrer'
-        >
+        <a href={Contact.youtube} target={'_blank'} className={buttonTypes({ intent: 'primary' })} rel='noreferrer'>
           {t('visit-chanel')}
         </a>
       </div>

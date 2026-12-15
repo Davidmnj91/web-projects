@@ -1,10 +1,12 @@
 export enum Destinations {
   PRAGUE = 'prague',
-  MADRID = 'madrid',
   MALAGA = 'malaga',
   KRAKOW = 'krakow',
   DUBLIN = 'dublin',
-  GHENT = 'ghent',
+  PORTO = 'porto',
+  VALLADOLID = 'valladolid',
+  SALAMANCA = 'salamanca',
+  PALERMO = 'palermo',
 }
 
 export type AvailableServices =

@@ -25,7 +25,7 @@ const MobileFooter = () => {
         <LocaleSwitcher />
         <Menu />
       </div>
-      <Image unoptimized src={erasmus_quality_standards.src} alt='eramus_quality_standards' width={125} height={125} />
+      <Image unoptimized src={erasmus_quality_standards.src} alt={t('erasmus-seal-alt')} width={125} height={125} />
       <div className='flex w-full flex-col items-center justify-center gap-2'>
         <div className='text-basics-white flex items-center gap-6'>
           <EnvelopeIcon size={32} weight='thin' />
@@ -44,17 +44,21 @@ const MobileFooter = () => {
         <Typography as='span' size='body-md' color='basics-white'>
           {t('follow-us')}
         </Typography>
-        <Link aria-label='lea4int instagram' href={Contact.instagram} target='_blank'>
+        <Link aria-label='Instagram' href={Contact.instagram} target='_blank'>
           <InstagramIcon size={24} />
+          <span className='sr-only'>Instagram</span>
         </Link>
-        <Link aria-label='lea4int linkedin' href={Contact.linkedin} target='_blank'>
+        <Link aria-label='LinkedIn' href={Contact.linkedin} target='_blank'>
           <LinkedinIcon size={24} />
+          <span className='sr-only'>LinkedIn</span>
         </Link>
-        <Link aria-label='lea4int facebook' href={Contact.facebook} target='_blank'>
+        <Link aria-label='Facebook' href={Contact.facebook} target='_blank'>
           <FacebookIcon size={24} />
+          <span className='sr-only'>Facebook</span>
         </Link>
-        <Link aria-label='lea4int youtube' href={Contact.youtube} target='_blank'>
+        <Link aria-label='YouTube' href={Contact.youtube} target='_blank'>
           <YoutubeIcon size={24} />
+          <span className='sr-only'>YouTube</span>
         </Link>
       </div>
       <div className='flex w-full items-center justify-between gap-6'>
@@ -66,7 +70,7 @@ const MobileFooter = () => {
         <Typography as='span' size='body-sm' color='basics-white'>
           {t('copyright')}
         </Typography>
-        <Link aria-label='privacy policy' href={'/privacy-policy'} target={'_blank'}>
+        <Link href={'/privacy-policy'} target={'_blank'}>
           <Typography as='span' size='body-sm' color='basics-white' className='underline'>
             {t('privacy-policy')}
           </Typography>
@@ -98,28 +102,26 @@ const DesktopFooter = () => {
               </Typography>
             </div>
           </div>
-          <Image
-            unoptimized
-            src={erasmus_quality_standards.src}
-            alt='eramus_quality_standards'
-            width={125}
-            height={125}
-          />
+          <Image unoptimized src={erasmus_quality_standards.src} alt={t('erasmus-seal-alt')} width={125} height={125} />
           <div className='text-basics-white flex gap-4'>
             <Typography as='span' size='body-md' color='basics-white'>
               {t('follow-us')}
             </Typography>
-            <Link aria-label='lea4int instagram' href={Contact.instagram} target='_blank'>
+            <Link aria-label='Instagram' href={Contact.instagram} target='_blank'>
               <InstagramIcon size={24} />
+              <span className='sr-only'>Instagram</span>
             </Link>
-            <Link aria-label='lea4int linkedin' href={Contact.linkedin} target='_blank'>
+            <Link aria-label='LinkedIn' href={Contact.linkedin} target='_blank'>
               <LinkedinIcon size={24} />
+              <span className='sr-only'>LinkedIn</span>
             </Link>
-            <Link aria-label='lea4int facebook' href={Contact.facebook} target='_blank'>
+            <Link aria-label='Facebook' href={Contact.facebook} target='_blank'>
               <FacebookIcon size={24} />
+              <span className='sr-only'>Facebook</span>
             </Link>
-            <Link aria-label='lea4int youtube' href={Contact.youtube} target='_blank'>
+            <Link aria-label='YouTube' href={Contact.youtube} target='_blank'>
               <YoutubeIcon size={24} />
+              <span className='sr-only'>YouTube</span>
             </Link>
           </div>
         </div>
@@ -139,7 +141,7 @@ const DesktopFooter = () => {
         <Typography as='span' size='body-sm' color='basics-white'>
           {t('copyright')}
         </Typography>
-        <Link aria-label='privacy policy' href={'/privacy-policy'} target={'_blank'}>
+        <Link href={'/privacy-policy'} target={'_blank'}>
           <Typography as='span' size='body-sm' color='basics-white' className='underline'>
             {t('privacy-policy')}
           </Typography>

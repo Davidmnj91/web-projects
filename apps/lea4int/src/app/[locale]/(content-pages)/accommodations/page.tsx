@@ -92,7 +92,7 @@ export default function Page({ params }: LanguagePageProps) {
       </section>
       <section id='top-destinations'>
         <div className='mb-16'>
-          <TopDestinations destinations={[Destinations.PRAGUE, Destinations.MADRID, Destinations.MALAGA]} />
+          <TopDestinations destinations={[Destinations.PRAGUE, Destinations.PORTO, Destinations.PALERMO]} />
         </div>
       </section>
     </div>

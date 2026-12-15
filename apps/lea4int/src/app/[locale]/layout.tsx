@@ -91,9 +91,9 @@ export default function RootLayout({ params, children }: RootLayoutProps) {
         <meta name='robots' content='index, follow' />
         <meta name='viewport' content='width=device-width, initial-scale=1.0' />
         <meta charSet='utf-8' />
-        <meta property='og:site_name' content='LEA 4 Internaltional' />
+        <meta property='og:site_name' content='LEA 4 International' />
         <meta property='og:locale' content={locale} />
-        <meta property='og:title' content='LEA 4 Internaltional' />
+        <meta property='og:title' content='LEA 4 International' />
         <meta
           property='og:description'
           content='LEA 4 International promotes Leading Education Abroad through the planification, implementation and coordination of a variety of educational projects. We work in collaboration with funding programs such as Erasmus+ in different European countries.'
@@ -101,7 +101,7 @@ export default function RootLayout({ params, children }: RootLayoutProps) {
         <meta property='og:type' content='website' />
         <meta property='og:url' content='https://lea4int.com' />
         <meta property='og:image' content={`https://lea4int.com${lea4international.src}`} />
-        <meta property='og:image:alt' content='LEA 4 Internaltional' />
+        <meta property='og:image:alt' content='LEA 4 International' />
         <meta property='og:image:type' content='image/png' />
         <meta property='og:image:width' content='948' />
         <meta property='og:image:height' content='780' />

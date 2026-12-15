@@ -1,8 +1,8 @@
 import { MailhogContainer } from '@web-projects/test'
 import { afterAll, afterEach, beforeAll, describe, expect, test } from 'vitest'
 
-import { sendEmail } from './email'
 import { Constants } from '../config/constants'
+import { sendEmail } from './email'
 
 describe('Etimatic Email Integration Test', () => {
   let container: MailhogContainer
