@@ -1,8 +1,8 @@
 import { notFound } from 'next/navigation'
 import { setRequestLocale } from 'next-intl/server'
-import React from 'react'
 
 import type { Language } from '@/i18n/config'
+import type React from 'react'
 
 import { Header } from '@/components/header/header'
 import { languages } from '@/i18n/config'

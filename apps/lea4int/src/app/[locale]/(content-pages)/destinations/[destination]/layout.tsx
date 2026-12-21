@@ -1,7 +1,8 @@
 import { CaretLeftIcon } from '@phosphor-icons/react/dist/ssr'
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
-import React from 'react'
+
+import type React from 'react'
 
 import { BigButton } from '@/components/button/big-button'
 import { Typography } from '@/components/typography/typography'

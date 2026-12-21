@@ -2,7 +2,9 @@ import { EnvelopeIcon, PhoneIcon } from '@phosphor-icons/react/dist/ssr'
 import { headers } from 'next/headers'
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
-import React, { use } from 'react'
+import { use } from 'react'
+
+import type React from 'react'
 
 import { tagButtonTypes } from '@/components/button/button'
 import { Typography } from '@/components/typography/typography'
