@@ -2,11 +2,12 @@ import { notFound } from 'next/navigation'
 import Script from 'next/script'
 import { useMessages } from 'next-intl'
 import { setRequestLocale } from 'next-intl/server'
-import React, { use } from 'react'
+import { use } from 'react'
 
 import lea4international from '../../../public/images/lea4international.png'
 
 import type { Language } from '@/i18n/config'
+import type React from 'react'
 
 import { cormorant, ubuntu } from '@/app/fonts'
 import { ContactUs } from '@/components/contact-us/contact-us'
